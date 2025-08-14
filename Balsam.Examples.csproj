@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>netstandard2.0</TargetFramework>
+		<Title>Balsam.Examples.dll</Title>
+		<Company>Balsam Research, LLC</Company>
+		<Product>Balsam Research Backtesting Framework</Product>
+		<Description>Example strategies that can be run in the Balsam Backtester.</Description>
+		<Authors>Balsam Research, LLC</Authors>
+		<Copyright>Copyright © 2025 Balsam Research, LLC</Copyright>
+		<AssemblyVersion>1.0.0.0</AssemblyVersion>
+		<FileVersion>1.0.2</FileVersion>
+		<PackageVersion>1.0.2</PackageVersion>
+		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
+		<PackageId>Balsam.Examples</PackageId>
+		<PackageProjectUrl>https://www.balsamresearch.com/backtester</PackageProjectUrl>
+		<PackageIcon>BalsamLogo.png</PackageIcon>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+		<PackageTags>Balsam Research backtest trading financial markets trend following</PackageTags>
+		<PackageOutputPath>..\..\BacktesterNG3\nupkg</PackageOutputPath>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="..\..\BacktesterNG3\BalsamLogo.png">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+		<None Include="README.md">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+		<None Include="License.md">
+			<Pack>True</Pack>
+			<PackagePath>\</PackagePath>
+		</None>
+	</ItemGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="Balsam.Backtester" Version="1.1.1" />
+	</ItemGroup>
+
+</Project>
