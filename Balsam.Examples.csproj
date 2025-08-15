@@ -9,8 +9,8 @@
 		<Authors>Balsam Research, LLC</Authors>
 		<Copyright>Copyright © 2025 Balsam Research, LLC</Copyright>
 		<AssemblyVersion>1.0.0.0</AssemblyVersion>
-		<FileVersion>1.0.2</FileVersion>
-		<PackageVersion>1.0.2</PackageVersion>
+		<FileVersion>1.0.3</FileVersion>
+		<PackageVersion>1.0.3</PackageVersion>
 		<GeneratePackageOnBuild>False</GeneratePackageOnBuild>
 		<PackageId>Balsam.Examples</PackageId>
 		<PackageProjectUrl>https://www.balsamresearch.com/backtester</PackageProjectUrl>
@@ -20,6 +20,7 @@
 		<PackageOutputPath>..\..\BacktesterNG3\nupkg</PackageOutputPath>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
 		<PackageRequireLicenseAcceptance>False</PackageRequireLicenseAcceptance>
+		<RepositoryUrl>https://github.com/BalsamResearch/balsam-examples</RepositoryUrl>
 	</PropertyGroup>
 
 	<ItemGroup>
